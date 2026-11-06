@@ -187,7 +187,7 @@ h2:empty,
 .intro {
   width: min(100% - 2 * var(--gutter), 700px);
   margin: 0 auto;
-  padding: 11vw 0 6vw;
+  padding: 4vw 0 6vw;
   font-size: 1.2rem;
 }
 
@@ -214,31 +214,71 @@ h2:empty,
   color: var(--light);
 }
 
-/* Gallery */
-/* Rows of one landscape and one portrait picture. A landscape slot is exactly
-   twice as wide as a portrait one, and both are the same height. */
-.gallery {
-  --gallery-gap: 7.6vw;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--gallery-gap);
-  padding: 4vw var(--gutter);
+/* Story: a text column with pictures floated left and right so the text flows
+   around them. A landscape picture is twice as wide as a portrait one, and both
+   are the same height. */
+.story {
+  width: min(100% - 2 * var(--gutter), 900px);
+  margin: 0 auto;
+  padding-bottom: 4vw;
+  font-size: 1.05rem;
 }
 
-.gallery .slot {
+.story .section-title {
+  margin: 4vw 0 2rem;
+}
+
+.story p {
+  margin: 0 0 1.2em;
+}
+
+/* Stops the last picture from hanging out below the section. */
+.story::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* clear: each picture starts below the previous one, so two pictures never end
+   up side by side with a thin strip of text squeezed between them. */
+.story figure {
+  clear: both;
+  width: 26%;
+  margin: 0.3em 0 1.5em;
+}
+
+.story figure.landscape {
+  width: 52%;
+}
+
+.story figure.left {
+  float: left;
+  margin-right: 2rem;
+}
+
+.story figure.right {
+  float: right;
+  margin-left: 2rem;
+}
+
+.story .slot {
   position: relative;
-  flex: 0 0 calc((100% - var(--gallery-gap)) / 3);
   aspect-ratio: 5 / 7;
 }
 
-.gallery .slot.landscape {
-  flex-basis: calc((100% - var(--gallery-gap)) * 2 / 3);
+.story .landscape .slot {
   aspect-ratio: 10 / 7;
 }
 
-.gallery .slot img {
+.story .slot img {
   position: absolute;
   inset: 0;
+}
+
+.story figcaption {
+  margin-top: 0.5em;
+  font-size: 0.8rem;
+  line-height: 1.4;
 }
 
 /* Section titles above the gallery and the speakers */
@@ -355,8 +395,17 @@ h2:empty,
     margin-left: 0;
   }
 
-  .gallery {
-    --gallery-gap: 5vw;
+  /* Too narrow for text beside a picture: stack them instead. */
+  .story figure,
+  .story figure.left,
+  .story figure.right {
+    float: none;
+    width: 60%;
+    margin: 0.3em auto 1.5em;
+  }
+
+  .story figure.landscape {
+    width: 100%;
   }
 
   .speakers {
