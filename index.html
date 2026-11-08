@@ -55,43 +55,64 @@
     <!-- Story: text with pictures that the text flows around.
          Each picture is a <figure>; add class "left" or "right" for the side it sits on,
          and "landscape" for a wide picture. The <figcaption> is the small text below it;
-         delete the <figcaption> line if a picture needs no caption. -->
+         delete the <figcaption> line if a picture needs no caption.
+         A <div class="photo-row"> puts pictures side by side over the full width, all the
+         same height (a landscape picture twice as wide as a portrait one).
+         A <figure class="wide"> is one panoramic picture over the full width. -->
     <section class="story">
       <h2 class="section-title">Ons verhaal</h2>
 
-      <p>Het verhaal begint eigenlijk een aantal decennia geleden. Mijn oudoom kocht samen met mijn opa (Joop sr.) een dansschool aan de Vijverhofstraat in Rotterdam. Het idee was om hier een partycentrum van te maken dat afgehuurd kon worden voor feesten onder de naam Dansen bij Jansen.</p>
+      <p>Het verhaal begint eigenlijk een aantal decennia geleden. Mijn oudoom kocht samen met mijn opa (Joop sr.) een dansschool aan de Vijverhofstraat in Rotterdam. Het idee was om hier een partycentrum van te maken dat afgehuurd kon worden voor feesten onder de naam 'Dansen bij Jansen'.</p>
 
       <figure class="right landscape">
         <div class="slot"><img src="assets/images/gallery-01.jpg" alt=""></div>
-        <figcaption>Bijschrift bij de eerste foto: wat is er te zien, en wanneer is hij gemaakt?</figcaption>
+        <figcaption>Opa en Oma achter de bar, jaren 60</figcaption>
       </figure>
 
-      <p>Mijn vader (Joop jr.) heeft hier ook gewerkt, maar nu Dansen bij Jansen al een tijdje niet meer bestaat en de sporen ervan zijn verdwenen, is er toch iets achtergebleven. Iedere kans die Joop jr. ziet om mensen uit te nodigen, doet hij dit ook.</p>
+      <p>Mijn vader (Joop jr.) heeft hier ook gewerkt, maar nu Dansen bij Jansen al een tijdje niet meer bestaat en de sporen ervan zijn verdwenen, is er toch iets achtergebleven: mensen ontvangen en ze een goede avond bezorgen. Iedere kans die Joop jr. ziet om mensen uit te nodigen, grijpt hij.</p>
 
-      <p>Voor een goede gastheer zijn drie dingen belangrijk: eten, drank en muziek. Voor de drank en het eten zal ik nooit aan hem twijfelen, maar de muziek loopt soms nog wat stroef.</p>
+      <p>Voor een geslaagde avond zijn drie dingen belangrijk (van hoogste naar laagste prioriteit): drank, muziek en eten. Over de drank en het eten zal ik nooit aan hem twijfelen, maar de muziek loopt soms nog wat stroef.</p>
+
+      <!-- A wide picture across the full width of the text column. -->
+      <figure class="wide">
+        <div class="slot"><img src="assets/images/gallery-05.jpg" alt=""></div>
+        <figcaption>Joop Sr opgetild bij de ingang</figcaption>
+      </figure>
 
       <figure class="left">
         <div class="slot"><img src="assets/images/gallery-02.jpg" alt=""></div>
-        <figcaption>Bijschrift bij de tweede foto.</figcaption>
+        <figcaption>Joop Sr achter de draaitafel</figcaption>
       </figure>
 
-      <p>Joop zou je een audiofiel kunnen noemen: "iemand met een grote passie voor het zo natuurgetrouw en gedetailleerd mogelijk weergeven van muziek en geluid". Maar audiofielen zijn een beetje vreemde types. Muziek is vrijwel de hele menselijke geschiedenis gebruikt om mensen samen te brengen; audiofielen hebben een manier gevonden om dat te verbeteren: een audio-installatie maken waar eigenlijk maar één persoon tegelijk naar kan luisteren, zonder enige beweging. En de muziek die je luistert, moet de speakers wel tot hun recht laten komen, wat meestal neerkomt op nogal vreemde muziek.</p>
+      <p>Joop zou je een audiofiel kunnen noemen (iemand met een grote passie voor het zo natuurgetrouw en gedetailleerd mogelijk weergeven van muziek en geluid). Maar audiofielen zijn een beetje vreemde types.</p>
 
-      <p>En ik ben het met hem eens: kwalitatief goed geluid is heel belangrijk, maar het hoeft geen eenzame ervaring te zijn.</p>
+      <p>Muziek is vrijwel de hele menselijke geschiedenis gebruikt om mensen samen te brengen; audiofielen hebben een manier gevonden om dat te verbeteren: een audio-installatie maken waar eigenlijk maar één persoon tegelijk naar kan luisteren, zonder enige beweging, en de muziek die je luistert moet wel de speakers tot hun recht laten komen, wat meestal neerkomt op nogal vreemde muziek.</p>
 
-      <figure class="right">
-        <div class="slot"><img src="assets/images/gallery-04.jpg" alt=""></div>
-        <figcaption>Bijschrift bij de derde foto.</figcaption>
-      </figure>
+      <div class="photo-row">
+        <figure class="landscape">
+          <div class="slot"><img src="assets/images/gallery-07.jpg" alt=""></div>
+          <figcaption>Bruiloft van mijn opa en oma bij Jansen, jaren 60</figcaption>
+        </figure>
+        <figure class="landscape">
+          <div class="slot"><img src="assets/images/gallery-06.jpg" alt=""></div>
+          <figcaption>Joop Sr en Joop Jr in het midden, jaren 80</figcaption>
+        </figure>
+      </div>
 
-      <p>Van daaruit is het idee ontstaan. </p>
+      <p>En ik ben het met hem eens: kwalitatief goed geluid is heel belangrijk, maar het hoeft geen eenzame ervaring te zijn. Deze systemen waar veel tijd en liefde in zitten, verdienen het om gedeeld te worden.</p>
 
-      <figure class="left landscape">
-        <div class="slot"><img src="assets/images/gallery-03.jpg" alt=""></div>
-        <figcaption>Bijschrift bij de vierde foto.</figcaption>
-      </figure>
+      <p>Van daaruit is het idee ontstaan. We willen audiosystemen bouwen waar mensen trots op kunnen zijn, zo trots dat je ze wil delen met andere mensen.</p>
 
-      <p>Niet elk gebruiksvoorwerp hoeft lelijk te zijn, zeker niet als je het in je woonkamer zet.</p>
+      <div class="photo-row">
+        <figure>
+          <div class="slot"><img src="assets/images/gallery-04.jpg" alt=""></div>
+          <figcaption>Bekendheid bij Jansen</figcaption>
+        </figure>
+        <figure class="landscape">
+          <div class="slot"><img src="assets/images/gallery-03.jpg" alt=""></div>
+          <figcaption>Oudtante en mijn overgrootvader achter de bar, jaren 60</figcaption>
+        </figure>
+      </div>
     </section>
 
   </main>

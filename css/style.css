@@ -275,6 +275,35 @@ h2:empty,
   inset: 0;
 }
 
+/* Pictures side by side. Widths are shared out 1 : 2 between portrait and
+   landscape, so every picture in the row ends up the same height. */
+.story .photo-row {
+  clear: both;
+  display: flex;
+  gap: 2rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.story .photo-row figure {
+  flex: 1 1 0;
+  width: auto;
+  margin: 0;
+}
+
+.story .photo-row figure.landscape {
+  flex-grow: 2;
+}
+
+/* One panoramic picture over the full width of the column. */
+.story figure.wide {
+  width: 100%;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.story .wide .slot {
+  aspect-ratio: 16 / 9;
+}
+
 .story figcaption {
   margin-top: 0.5em;
   font-size: 0.8rem;
@@ -404,7 +433,21 @@ h2:empty,
     margin: 0.3em auto 1.5em;
   }
 
-  .story figure.landscape {
+  .story figure.landscape,
+  .story figure.wide {
+    width: 100%;
+  }
+
+  .story .photo-row {
+    display: block;
+  }
+
+  .story .photo-row figure {
+    width: 60%;
+    margin: 0 auto 1.5em;
+  }
+
+  .story .photo-row figure.landscape {
     width: 100%;
   }
 
