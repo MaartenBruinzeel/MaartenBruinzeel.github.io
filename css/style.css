@@ -319,16 +319,32 @@ h2:empty,
   text-align: center;
 }
 
-/* Speakers: 4 portrait pictures in a row */
+/* Speakers: one photo edge to edge, specs in a narrow column below it */
 .speakers {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 4vw;
-  padding: 4vw var(--gutter);
+  padding: 4vw 0;
 }
 
-.speakers .slot {
-  aspect-ratio: 3 / 4;
+.speakers-photo {
+  width: 100%;
+  height: auto;
+}
+
+/* Label and value side by side, one spec per line. */
+.speaker-specs {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4em 2rem;
+  width: min(100% - 2 * var(--gutter), 700px);
+  margin: 2rem auto 0;
+}
+
+.speaker-specs dt {
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+.speaker-specs dd {
+  margin: 0;
 }
 
 /* Banner */
@@ -449,11 +465,6 @@ h2:empty,
 
   .story .photo-row figure.landscape {
     width: 100%;
-  }
-
-  .speakers {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 5vw;
   }
 
   .banner {
